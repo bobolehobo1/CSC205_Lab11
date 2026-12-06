@@ -1,1 +1,6 @@
 /pom.xml
+/bin/linkedlist
+/target/classes/linkedlist
+/.classpath
+/.project
+/.settings
