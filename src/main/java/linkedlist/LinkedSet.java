@@ -3,7 +3,7 @@ package linkedlist;
 /**
  * A quick demo of how to implement a set using a singly-linked list
  * 
- * @author trao
+ * @author Beau Lang and Ly Pham
  *
  */
 public class LinkedSet<T> {
@@ -31,7 +31,9 @@ public class LinkedSet<T> {
     // use the methods in SLList class above to check if str is already
     // in ‘body’ and if not use the appropriate method to insert it at
     // the end or at the front (order in a set does not matter)
-
+    if (!member(str))
+      body.insertAt(str, body.size());
+    return;
   }
 
   // ----------------------------------------------------------------
