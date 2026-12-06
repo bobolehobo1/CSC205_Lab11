@@ -48,9 +48,7 @@ public class LinkedSet<T> {
     // Write your code here
     // Insert all elements one by one. CALL THE insert()METHOD YOU WROTE
     // ABOVE IN A LOOP TO DO THIS JOB
-    if ( body.isEmpty() ) {
-        for ( T str:elements ) { insert( str ); } 
-    } 
+    for ( T str:elements ) { insert( str ); } 
   }
 
   // --------------------------------------------------------------
@@ -75,11 +73,11 @@ public class LinkedSet<T> {
     // Now insert all the elements of the other set that
     // are not in the set called result to write this code
     // Use SLList methods on resultBody and otherBody to do this
-    otherBody.resetCurrentElement(); 
+    otherBody.resetCurrentElement();
 
-    while (otherBody.hasMoreElements()) { 
-      result.insert(otherBody.nextElement()); 
-    } 
+    while (otherBody.hasMoreElements()) {
+      result.insert(otherBody.nextElement());
+    }
 
     return result;
   }
@@ -102,7 +100,7 @@ public class LinkedSet<T> {
     body.resetCurrentElement();
     otherBody.resetCurrentElement();
     while ( body.hasMoreElements() ) {
-        if ( member(otherBody.nextElement()) ) {resultBody.insertAt(body.nextElement(), body.size());}
+        if ( member(otherBody.nextElement()) ) {resultBody.insertAt(body.nextElement(), resultBody.size());}
     }
     return result;
   }
