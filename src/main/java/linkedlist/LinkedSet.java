@@ -100,7 +100,7 @@ public class LinkedSet<T> {
     body.resetCurrentElement();
     otherBody.resetCurrentElement();
     for ( int i=0; i<body.size(); i++ ) {
-        if ( member(otherBody.nextElement()) ) {result.insert(otherBody.elementAt(i));}
+        if ( member(otherBody.nextElement()) ) {resultBody.insertAt(otherBody.elementAt(i), resultBody.size());}
         body.nextElement();
     }
     return result;
