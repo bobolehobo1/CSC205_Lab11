@@ -99,8 +99,9 @@ public class LinkedSet<T> {
     // but the algorithm is slightly different
     body.resetCurrentElement();
     otherBody.resetCurrentElement();
-    while ( body.hasMoreElements() ) {
-        if ( member(otherBody.nextElement()) ) {resultBody.insertAt(body.nextElement(), resultBody.size());}
+    for ( int i=0; i<body.size(); i++ ) {
+        if ( member(otherBody.nextElement()) ) {result.insert(otherBody.elementAt(i));}
+        body.nextElement();
     }
     return result;
   }
