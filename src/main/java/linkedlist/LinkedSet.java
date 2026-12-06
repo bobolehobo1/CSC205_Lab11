@@ -48,7 +48,9 @@ public class LinkedSet<T> {
     // Write your code here
     // Insert all elements one by one. CALL THE insert()METHOD YOU WROTE
     // ABOVE IN A LOOP TO DO THIS JOB
-
+    if ( body.getHead() == null ) {
+        for ( T str:elements ) { insert( str ); } 
+    } 
   }
 
   // --------------------------------------------------------------
@@ -87,6 +89,7 @@ public class LinkedSet<T> {
     // to write this code. It is on similar lines to union()
     // in the sense that you will have to use methods from SLList
     // but the algorithm is slightly different
+
 
     return result;
   }
