@@ -63,10 +63,20 @@ public class LinkedSet<T> {
     // Hint:
     // Use SLList methods on body and resultBody
     // to write this code
+    resultBody.resetCurrentElement();
+
+    while (resultBody.hasMoreElements()) {
+      result.insert(resultBody.nextElement());
+    }
 
     // Now insert all the elements of the other set that
     // are not in the set called result to write this code
     // Use SLList methods on resultBody and otherBody to do this
+    otherBody.resetCurrentElement();
+
+    while (otherBody.hasMoreElements()) {
+      result.insert(otherBody.nextElement());
+    }
 
     return result;
   }
